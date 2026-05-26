@@ -1,4 +1,4 @@
-# Lab 8 — UI Testing
+# Lab8Testing
 
 UI automation tests for [Magento Software Testing Board](https://magento.softwaretestingboard.com/) using Playwright and Puppeteer.
 
